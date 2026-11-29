@@ -1,4 +1,11 @@
 
+.metadata/
+eclipse/
+.settings/
+bin/
+*.class
+
+
 # Java compiled files
 *.class
 
