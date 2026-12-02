@@ -1,13 +1,13 @@
-package com.kodewala.collection4;
+package com.kodewala.collection.linkedlist;
 
 import java.util.LinkedList;
 
-public class Driver2 {
-  
+public class Driver {
+
 	public static void main(String[] args) {
-		
-		LinkedList<String>list = new LinkedList<String>();
-		
+
+		LinkedList<String> list = new LinkedList<String>();
+
 		list.add("BLR");
 		list.add("CH");
 		list.add("HYD");
@@ -16,9 +16,8 @@ public class Driver2 {
 		list.add("CG");
 		list.add("AHM");
 
-		list.add(5,"BR");
+		list.add("AHM");
 
 		System.out.println(list);
-		
 	}
 }

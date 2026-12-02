@@ -8,7 +8,7 @@ public class Driver {
 
 	public static void main(String[] args) {
 
-		String city1 = "Chennai";
+		String city1 = "BLR";
 		String city2 = "Chennai";
 
 		int hash1 = city1.hashCode();

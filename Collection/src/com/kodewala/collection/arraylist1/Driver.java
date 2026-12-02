@@ -1,4 +1,4 @@
-package com.kodewala.collection1;
+package com.kodewala.collection.arraylist1;
 
 public class Driver {
    
