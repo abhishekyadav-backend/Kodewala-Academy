@@ -5,6 +5,10 @@ import java.util.TreeSet;
 
 public class Driver2 {
 
+	public Driver2() {
+		super();
+	}
+
 	public static void main(String[] args) {
 
 		Set<String> cities = new TreeSet<String>(); // O(log N)
