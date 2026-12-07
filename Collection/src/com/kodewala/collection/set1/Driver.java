@@ -1,4 +1,4 @@
-package com.kodewala.collection.set;
+package com.kodewala.collection.set1;
 
 class Person {
 

@@ -1,4 +1,4 @@
-package com.kodewala.collection.linkedlist;
+package com.kodewala.collection.linkedlist1;
 
 import java.util.LinkedList;
 

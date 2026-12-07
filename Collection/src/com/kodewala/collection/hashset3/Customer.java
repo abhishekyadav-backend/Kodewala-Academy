@@ -1,4 +1,4 @@
-package com.kodewala.collection.hashset2;
+package com.kodewala.collection.hashset3;
 
 import com.kodewala.collection.pratice6.CustomerId;
 

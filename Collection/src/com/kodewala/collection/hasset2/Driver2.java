@@ -1,4 +1,4 @@
-package com.kodewala.collection.hasset;
+package com.kodewala.collection.hasset2;
 
 import java.util.HashSet;
 import java.util.Set;
