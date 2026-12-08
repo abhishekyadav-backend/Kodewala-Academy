@@ -11,9 +11,9 @@ public class BankCustomerRecords {
 		record.add(101);
 		record.add(102);
 		record.add(103);
-		record.add(104);
-		record.add(105);
-
+//		record.add(104);
+//		record.add(105);
+//
 		// Adding duplicates
 		record.add(102);
 		record.add(104);

@@ -1,0 +1,23 @@
+package com.kodewala.collection.treeset;
+
+public class Product implements Comparable<Product> {
+
+	String productName;
+	String productType;
+
+	public Product(String productName, String productType) {
+		super();
+		this.productName = productName;
+		this.productType = productType;
+	}
+
+	@Override
+	public int compareTo(Product p) {
+		
+		System.out.println("Comparing(new):"+this.productName+",against(excisting));
+		System.out.println("result is:"+this.productName.compareTo(p.productName));		
+		
+		return  this.productName.compareTo(p.productName);
+	}
+
+}
