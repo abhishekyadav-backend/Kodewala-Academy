@@ -1,0 +1,12 @@
+package com.kodewala.collection.pratice11;
+
+import java.nio.channels.NonReadableChannelException;
+import java.util.ArrayList;
+
+public class CustomerRecords {
+
+	public static void main(String[] args) {
+
+		ArrayList<String> customer = new ArrayList<>();
+	}
+}

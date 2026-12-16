@@ -1,0 +1,20 @@
+package com.kodewala.collection.pratice8;
+
+import java.util.LinkedHashSet;
+
+public class Customer3 {
+
+	public static void main(String[] args) {
+
+		LinkedHashSet<Integer> customer = new LinkedHashSet<Integer>();
+
+		customer.add(7788);
+		customer.add(98766);
+		customer.add(7788);
+		customer.add(98766);
+		customer.add(7789);
+		customer.add(98744);
+	} 
+    public boolean eq
+
+}

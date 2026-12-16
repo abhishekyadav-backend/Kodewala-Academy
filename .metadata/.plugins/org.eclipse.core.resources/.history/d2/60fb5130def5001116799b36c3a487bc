@@ -1,0 +1,20 @@
+package com.kodewala.pratice10;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class MapPratice {
+
+	public static void main(String[] args) {
+
+		Map<Integer, String> customer = new HashMap<>();
+
+		customer.put(101, "Rahul");
+		customer.put(102, "Amit");
+		customer.put(103, "Abhishek");
+		
+		System.out.println(customer);
+		customer.containsValue(104);
+		System.out.println(customer.size());
+	}
+}

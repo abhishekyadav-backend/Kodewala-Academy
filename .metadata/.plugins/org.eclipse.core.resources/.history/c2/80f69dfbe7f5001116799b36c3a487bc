@@ -1,0 +1,15 @@
+package com.kodewala.pratice10;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Mappratice4 {
+   
+	public static void main(String[] args) {
+		
+		Map<Integer,Integer> balance = new HashMap<>();
+		
+		    balance.put(101,50000);
+		    balance.put(102,75000);
+	}
+}

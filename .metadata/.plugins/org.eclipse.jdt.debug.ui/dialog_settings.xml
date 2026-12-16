@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="expressionHistory">
+	</section>
+	<section name="conditionHistory">
+	</section>
+	<section name="org.eclipse.jdt.internal.debug.ui.ExpressionInformationControlCreator$ExpressionInformationControl">
+		<item key="WIDTH" value="652"/>
+		<item key="HEIGHT" value="204"/>
+		<item key="SashWeightTree" value="200"/>
+		<item key="SashWeightDetails" value="200"/>
+	</section>
+	<section name="org.eclipse.jdt.debug.ui.MAIN_METHOD_SELECTION_DIALOG">
+		<item key="ShowStatusLine" value="true"/>
+		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History&gt;&#x0D;&#x0A;&lt;historyRootNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Inheritance2class/src&amp;lt;com.kodewala.inheritance.pratice.multi{Account.java[PremiumSavingAccount&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Polymorphism2class/src&amp;lt;com.kodewala.ploymorphism{Client.java[Client&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Abstraction/src&amp;lt;com.kodewala.abst{Order.java[Order&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Interface/src&amp;lt;com.kodewala.Interface{Driver.java[Driver&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=InterfaceClean/src&amp;lt;com.kodewala.interfaceclean{Driver.java[Driver&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=InterfaceType/src&amp;lt;com.kodewala.interfacetype2.pratice{BackupService.java[BackupService&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=De-Serialization/src&amp;lt;com.whatsapp.massage.pratice{TestEmployeeDeserialization.java[TestEmployeeDeserialization&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=HeapMemory/src&amp;lt;com.kodewala.pratice{HeapMemory.java[HeapMemory&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Exception/src&amp;lt;com.kodewala.exception3{Driver2.java[Driver2&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Exception/src&amp;lt;com.kodewala.exception.pratice1{OrderProcessing.java[OrderProcessing&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Exception/src&amp;lt;com.kodewala.exception.pratice1{AccountTransaction.java[AccountTransaction&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=Exception/src&amp;lt;com.kodewala.exception.pratice4{UserService.java[UserService&lt;/infoNode&gt;&#x0D;&#x0A;&lt;/historyRootNode&gt;&#x0D;&#x0A;&lt;/History&gt;"/>
+		<section name="DialogBoundsSettings">
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_WIDTH" value="600"/>
+			<item key="DIALOG_X_ORIGIN" value="179"/>
+			<item key="DIALOG_Y_ORIGIN" value="0"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+</section>

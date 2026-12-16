@@ -1,0 +1,15 @@
+package com.kodewala.collection.pratice12;
+
+import java.util.concurrent.CopyOnWriteArrayList;
+
+public class BankingTransaction {
+   
+	public static void main(String[] args) {
+		
+		CopyOnWriteArrayList<String> transaction =  new CopyOnWriteArrayList<>();
+		
+		
+		
+		
+	}
+}

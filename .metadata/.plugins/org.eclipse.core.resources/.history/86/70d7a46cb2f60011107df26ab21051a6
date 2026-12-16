@@ -1,0 +1,12 @@
+package com.kodewala.constructor.practice;
+
+public class ProductDriver {
+
+	public static void main(String[] args) {
+
+		Product p1 = new Product("Keybord", 345, "Mechanical Keyboard", 5);
+		System.out.println(p1);
+		
+		Product p2 = new Product(null, null)
+	}
+}

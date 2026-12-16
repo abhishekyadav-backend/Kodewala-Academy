@@ -1,0 +1,18 @@
+package com.kodewala.pratice10;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class MapPratice6 {
+   
+	public static void main(String[] args) {
+		
+		Map<Integer, String>transaction = new HashMap<>();
+		  
+		transaction.put(1001,"SUCCESS");
+		transaction.put(1001,"PENDING");
+		transaction.put(1001,"FAILED");
+		transaction.put(1001,"SUCCESS");
+		
+	}
+}

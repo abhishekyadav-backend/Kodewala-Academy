@@ -1,0 +1,28 @@
+package com.kodewala.constructor.practice;
+
+public class Product {
+
+	String productName;
+	double price;
+	String decription;
+	int quality;
+
+	public Product(String productName, double price, String decription, int quality) {
+		super();
+		this.productName = productName;
+		this.price = price;
+		this.decription = decription;
+		this.quality = quality;
+	}
+
+	public Product(String productName, String decription) {
+
+		this.productName = productName;
+		this.decription = decription;
+
+	}
+
+	public Product() {
+
+	}
+}

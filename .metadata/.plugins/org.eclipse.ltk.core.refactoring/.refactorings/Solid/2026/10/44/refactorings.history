@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.kodewala.classworke.Delivery&apos; to &apos;DeliveryProcessor&apos;&#x0D;&#x0A;- Original project: &apos;classworke&apos;&#x0D;&#x0A;- Original element: &apos;com.kodewala.classworke.Delivery&apos;&#x0D;&#x0A;- Renamed element: &apos;com.kodewala.classworke.DeliveryProcessor&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Rename similarly named elements&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Delivery&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.kodewala.classworke{Delivery.java[Delivery" matchStrategy="1" name="DeliveryProcessor" qualified="false" references="true" similarDeclarations="true" stamp="1793072770173" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,26 @@
+package com.kodewala.pratice11;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Driver {
+
+	public static void main(String[] args) {
+
+		List<String> products = new ArrayList<String>();
+
+		products.add("Iphone");
+		products.add("Vivo");
+		products.add("Iphone17");
+		products.add("LG");
+		products.add("Nokia");
+		products.add("Iphone18");
+
+		System.out.println(products);
+
+		for (int index = 0; index < products.size(); index++) {
+
+			System.out.println(products.get(index));
+		} 
+	}
+}
