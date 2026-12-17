@@ -1,119 +1,111 @@
-0:48:57 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
-0:48:57 Microsoft.Shutdown.TabStripModel.CloseAllTabs
-0:48:57 Microsoft.Shutdown.TabStripModel.CloseTabs
-0:48:57 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
-0:48:57 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
-0:48:57 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
-0:48:57 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
-0:48:57 Microsoft.Shutdown.TabStripModel.CloseWebContentses
-0:48:57 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-0:48:57 Tab83 RenderProcessGone
-0:48:57 Microsoft.UnloadController.ClearUnloadState
-0:48:57 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-0:48:57 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-0:48:57 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-0:48:57 Microsoft.UnloadController.ClearUnloadState
-0:48:57 Browser83 Close Tab83 at 0
-0:48:57 Microsoft.Shutdown.OnWindowClosing
-0:48:57 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-0:48:57 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:48:57 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-0:48:57 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-0:48:57 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-0:48:57 Widget Closed: WebView2MinimalFrame
-0:48:57 Microsoft.UnloadController.TabStripEmpty
-0:48:57 Widget Closed: WebView2MinimalFrame
-0:48:57 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:48:57 Microsoft.Shutdown.OnWindowClosing
-0:48:57 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-0:48:57 Microsoft.Browser_Removed
-0:48:57 Widget Closed: WebView2MinimalFrame
-0:55:41 Microsoft.Shutdown.OnWindowClosing
-0:00:00 Startup
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
-0:00:00 Microsoft.BrowserList.AddBrowser
-0:00:00 Browser1 Insert active Tab1 at 0
-0:00:00 Tab1 StartNav1 #auto_toplevel
-0:00:00 Tab1 StartNav2 #typed
-0:00:00 Tab1 FinishNav1
-0:00:00 Tab1 PageLoad
-0:00:00 Tab1 FinishNav2
-0:00:00 Tab1 PageLoad
-0:00:01 Memory Pressure: Moderate
-0:00:10 Microsoft.Shutdown.OnWindowClosing
-0:00:00 Startup
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
-0:00:00 Microsoft.BrowserList.AddBrowser
-0:00:00 Browser1 Insert active Tab1 at 0
-0:00:00 Tab1 StartNav1 #auto_toplevel
-0:00:00 Microsoft.Shutdown.OnWindowClosing
-0:00:00 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
-0:00:00 Microsoft.Shutdown.TabStripModel.CloseAllTabs
-0:00:00 Microsoft.Shutdown.TabStripModel.CloseTabs
-0:00:00 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
-0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
-0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
-0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
-0:00:00 Microsoft.Shutdown.TabStripModel.CloseWebContentses
-0:00:00 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-0:00:00 Tab1 FinishNav1 ERR_ABORTED
-0:00:00 Tab1 RenderProcessGone
-0:00:00 Microsoft.UnloadController.ClearUnloadState
-0:00:00 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-0:00:00 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-0:00:00 Microsoft.UnloadController.ClearUnloadState
-0:00:00 Browser1 Close Tab1 at 0
-0:00:00 Microsoft.Shutdown.OnWindowClosing
-0:00:00 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:00:00 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-0:00:00 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-0:00:00 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-0:00:00 Widget Closed: WebView2MinimalFrame
-0:00:00 Microsoft.UnloadController.TabStripEmpty
-0:00:00 Widget Closed: WebView2MinimalFrame
-0:00:00 Microsoft.BrowserList.AddBrowser
-0:00:00 Browser2 Insert active Tab2 at 0
-0:00:00 Tab2 StartNav2 #auto_toplevel
-0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:00:00 Microsoft.Shutdown.OnWindowClosing
-0:00:00 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-0:00:00 Microsoft.Browser_Removed
-0:00:00 Widget Closed: WebView2MinimalFrame
-0:00:00 Tab2 StartNav3 #typed
-0:00:00 Tab2 FinishNav2
-0:00:00 Tab2 PageLoad
-0:00:00 Tab2 FinishNav3
-0:00:00 Tab2 PageLoad
-0:00:01 Microsoft.Shutdown.OnWindowClosing
-0:00:00 Startup
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
-0:00:00 Microsoft.BrowserList.AddBrowser
-0:00:00 Browser1 Insert active Tab1 at 0
-0:00:00 Tab1 StartNav1 #auto_toplevel
-0:00:00 Tab1 StartNav2 #typed
-0:00:00 Tab1 FinishNav1
-0:00:00 Tab1 PageLoad
-0:00:00 Tab1 FinishNav2
-0:00:00 Tab1 PageLoad
-0:00:01 Tab1 StartNav3 #typed
-0:00:01 Tab1 FinishNav3
-0:00:01 Tab1 PageLoad
-0:00:04 Microsoft.Shutdown.OnWindowClosing
-0:00:00 Startup
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
-0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
-0:00:00 Microsoft.BrowserList.AddBrowser
-0:00:00 Browser1 Insert active Tab1 at 0
-0:00:00 Tab1 StartNav1 #auto_toplevel
-0:00:00 Tab1 StartNav2 #typed
-0:00:00 Tab1 FinishNav1
-0:00:00 Tab1 PageLoad
-0:00:00 Tab1 FinishNav2
-0:00:00 Tab1 PageLoad
-0:00:33 Microsoft.Shutdown.OnWindowClosing
+0:41:31 Tab44 StartNav316 #typed
+0:41:31 Tab44 FinishNav316 ERR_ABORTED
+0:41:31 Tab44 StartNav317 #typed
+0:41:31 Tab44 FinishNav317 ERR_ABORTED
+0:41:31 Tab44 StartNav318 #typed
+0:41:31 Tab44 FinishNav318 ERR_ABORTED
+0:41:31 Tab44 StartNav319 #typed
+0:41:31 Tab44 FinishNav319 ERR_ABORTED
+0:41:31 Tab44 StartNav320 #typed
+0:41:31 Tab44 FinishNav320 ERR_ABORTED
+0:41:31 Tab44 StartNav321 #typed
+0:41:31 Tab44 FinishNav321 ERR_ABORTED
+0:41:31 Tab44 StartNav322 #typed
+0:41:31 Tab44 FinishNav322 ERR_ABORTED
+0:41:31 Tab44 StartNav323 #typed
+0:41:31 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:41:31 Browser44 Close Tab44 at 0
+0:41:31 Microsoft.Shutdown.OnWindowClosing
+0:41:31 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:41:31 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+0:41:31 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:41:31 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:41:31 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:41:31 Widget Closed: WebView2MinimalFrame
+0:41:31 Microsoft.UnloadController.TabStripEmpty
+0:41:31 Microsoft.Browser_Removed
+0:41:31 Widget Closed: WebView2MinimalFrame
+0:41:31 Tab38 StartNav324 #typed
+0:41:31 Tab38 FinishNav324
+0:41:31 Tab38 PageLoad
+0:41:31 Tab38 StartNav325 #typed
+0:41:31 Tab38 FinishNav325
+0:41:31 Tab38 PageLoad
+0:41:37 Tab38 StartNav326 #typed
+0:41:37 Tab38 FinishNav326
+0:41:37 Tab38 PageLoad
+0:41:40 Tab38 StartNav327 #typed
+0:41:40 Tab38 FinishNav327
+0:41:40 Tab38 PageLoad
+0:41:40 Tab38 StartNav328 #typed
+0:41:40 Tab38 FinishNav328
+0:41:40 Tab38 PageLoad
+0:41:58 Tab38 StartNav329 #typed
+0:41:58 Tab38 FinishNav329
+0:41:58 Tab38 PageLoad
+0:43:22 Tab38 StartNav330 #typed
+0:43:22 Tab38 FinishNav330
+0:43:22 Tab38 PageLoad
+0:43:24 Tab38 StartNav331 #typed
+0:43:24 Tab38 FinishNav331
+0:43:24 Tab38 PageLoad
+0:43:27 Tab38 StartNav332 #typed
+0:43:27 Tab38 FinishNav332
+0:43:27 Tab38 PageLoad
+0:43:27 Tab38 StartNav333 #typed
+0:43:27 Tab38 FinishNav333
+0:43:27 Tab38 PageLoad
+0:43:33 Tab38 StartNav334 #typed
+0:43:33 Tab38 FinishNav334
+0:43:33 Tab38 PageLoad
+0:43:34 Tab38 StartNav335 #typed
+0:43:34 Tab38 FinishNav335
+0:43:34 Tab38 PageLoad
+0:43:37 Tab38 StartNav336 #typed
+0:43:37 Tab38 FinishNav336
+0:43:37 Tab38 PageLoad
+0:43:37 Tab38 StartNav337 #typed
+0:43:37 Tab38 FinishNav337
+0:43:37 Tab38 PageLoad
+0:43:47 Tab38 StartNav338 #typed
+0:43:47 Tab38 FinishNav338
+0:43:47 Tab38 PageLoad
+0:43:57 Tab38 StartNav339 #typed
+0:43:57 Tab38 FinishNav339
+0:43:57 Tab38 PageLoad
+0:43:58 Tab38 StartNav340 #typed
+0:43:58 Tab38 FinishNav340
+0:43:58 Tab38 PageLoad
+0:44:05 Tab38 StartNav341 #typed
+0:44:05 Tab38 FinishNav341
+0:44:05 Tab38 PageLoad
+0:44:06 Tab38 StartNav342 #typed
+0:44:06 Tab38 FinishNav342
+0:44:06 Tab38 PageLoad
+0:44:10 Tab38 StartNav343 #typed
+0:44:10 Tab38 FinishNav343
+0:44:10 Tab38 PageLoad
+0:44:11 Tab38 StartNav344 #typed
+0:44:11 Tab38 FinishNav344
+0:44:11 Tab38 PageLoad
+0:44:12 Tab38 StartNav345 #typed
+0:44:12 Tab38 FinishNav345
+0:44:12 Tab38 PageLoad
+0:44:13 Tab38 StartNav346 #typed
+0:44:13 Tab38 FinishNav346
+0:44:13 Tab38 PageLoad
+0:44:13 Tab38 StartNav347 #typed
+0:44:13 Tab38 FinishNav347
+0:44:13 Tab38 PageLoad
+0:44:13 Tab38 StartNav348 #typed
+0:44:13 Tab38 FinishNav348
+0:44:13 Tab38 PageLoad
+0:44:13 Tab38 StartNav349 #typed
+0:44:13 Tab38 FinishNav349
+0:44:13 Tab38 PageLoad
+0:44:23 Tab38 StartNav350 #typed
+0:44:23 Tab38 FinishNav350
+0:44:23 Tab38 PageLoad
+0:44:37 Tab38 StartNav351 #typed
+0:44:37 Tab38 FinishNav351
+0:44:37 Tab38 PageLoad
