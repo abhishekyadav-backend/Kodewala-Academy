@@ -1,3 +1,5 @@
-2026/12/17-22:49:15.902 24d4 Reusing MANIFEST F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/17-22:49:15.902 24d4 Recovering log #3
-2026/12/17-22:49:15.903 24d4 Reusing old log F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/21-10:12:47.624 294 Recovering log #109
+2026/12/21-10:12:47.625 294 Level-0 table #111: started
+2026/12/21-10:12:47.625 294 Level-0 table #111: 0 bytes OK
+2026/12/21-10:12:47.629 294 Delete type=0 #109
+2026/12/21-10:12:47.629 294 Delete type=3 #107

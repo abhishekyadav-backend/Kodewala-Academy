@@ -1,111 +1,169 @@
-0:41:31 Tab44 StartNav316 #typed
-0:41:31 Tab44 FinishNav316 ERR_ABORTED
-0:41:31 Tab44 StartNav317 #typed
-0:41:31 Tab44 FinishNav317 ERR_ABORTED
-0:41:31 Tab44 StartNav318 #typed
-0:41:31 Tab44 FinishNav318 ERR_ABORTED
-0:41:31 Tab44 StartNav319 #typed
-0:41:31 Tab44 FinishNav319 ERR_ABORTED
-0:41:31 Tab44 StartNav320 #typed
-0:41:31 Tab44 FinishNav320 ERR_ABORTED
-0:41:31 Tab44 StartNav321 #typed
-0:41:31 Tab44 FinishNav321 ERR_ABORTED
-0:41:31 Tab44 StartNav322 #typed
-0:41:31 Tab44 FinishNav322 ERR_ABORTED
-0:41:31 Tab44 StartNav323 #typed
-0:41:31 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-0:41:31 Browser44 Close Tab44 at 0
-0:41:31 Microsoft.Shutdown.OnWindowClosing
-0:41:31 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-0:41:31 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
-0:41:31 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-0:41:31 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-0:41:31 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-0:41:31 Widget Closed: WebView2MinimalFrame
-0:41:31 Microsoft.UnloadController.TabStripEmpty
-0:41:31 Microsoft.Browser_Removed
-0:41:31 Widget Closed: WebView2MinimalFrame
-0:41:31 Tab38 StartNav324 #typed
-0:41:31 Tab38 FinishNav324
-0:41:31 Tab38 PageLoad
-0:41:31 Tab38 StartNav325 #typed
-0:41:31 Tab38 FinishNav325
-0:41:31 Tab38 PageLoad
-0:41:37 Tab38 StartNav326 #typed
-0:41:37 Tab38 FinishNav326
-0:41:37 Tab38 PageLoad
-0:41:40 Tab38 StartNav327 #typed
-0:41:40 Tab38 FinishNav327
-0:41:40 Tab38 PageLoad
-0:41:40 Tab38 StartNav328 #typed
-0:41:40 Tab38 FinishNav328
-0:41:40 Tab38 PageLoad
-0:41:58 Tab38 StartNav329 #typed
-0:41:58 Tab38 FinishNav329
-0:41:58 Tab38 PageLoad
-0:43:22 Tab38 StartNav330 #typed
-0:43:22 Tab38 FinishNav330
-0:43:22 Tab38 PageLoad
-0:43:24 Tab38 StartNav331 #typed
-0:43:24 Tab38 FinishNav331
-0:43:24 Tab38 PageLoad
-0:43:27 Tab38 StartNav332 #typed
-0:43:27 Tab38 FinishNav332
-0:43:27 Tab38 PageLoad
-0:43:27 Tab38 StartNav333 #typed
-0:43:27 Tab38 FinishNav333
-0:43:27 Tab38 PageLoad
-0:43:33 Tab38 StartNav334 #typed
-0:43:33 Tab38 FinishNav334
-0:43:33 Tab38 PageLoad
-0:43:34 Tab38 StartNav335 #typed
-0:43:34 Tab38 FinishNav335
-0:43:34 Tab38 PageLoad
-0:43:37 Tab38 StartNav336 #typed
-0:43:37 Tab38 FinishNav336
-0:43:37 Tab38 PageLoad
-0:43:37 Tab38 StartNav337 #typed
-0:43:37 Tab38 FinishNav337
-0:43:37 Tab38 PageLoad
-0:43:47 Tab38 StartNav338 #typed
-0:43:47 Tab38 FinishNav338
-0:43:47 Tab38 PageLoad
-0:43:57 Tab38 StartNav339 #typed
-0:43:57 Tab38 FinishNav339
-0:43:57 Tab38 PageLoad
-0:43:58 Tab38 StartNav340 #typed
-0:43:58 Tab38 FinishNav340
-0:43:58 Tab38 PageLoad
-0:44:05 Tab38 StartNav341 #typed
-0:44:05 Tab38 FinishNav341
-0:44:05 Tab38 PageLoad
-0:44:06 Tab38 StartNav342 #typed
-0:44:06 Tab38 FinishNav342
-0:44:06 Tab38 PageLoad
-0:44:10 Tab38 StartNav343 #typed
-0:44:10 Tab38 FinishNav343
-0:44:10 Tab38 PageLoad
-0:44:11 Tab38 StartNav344 #typed
-0:44:11 Tab38 FinishNav344
-0:44:11 Tab38 PageLoad
-0:44:12 Tab38 StartNav345 #typed
-0:44:12 Tab38 FinishNav345
-0:44:12 Tab38 PageLoad
-0:44:13 Tab38 StartNav346 #typed
-0:44:13 Tab38 FinishNav346
-0:44:13 Tab38 PageLoad
-0:44:13 Tab38 StartNav347 #typed
-0:44:13 Tab38 FinishNav347
-0:44:13 Tab38 PageLoad
-0:44:13 Tab38 StartNav348 #typed
-0:44:13 Tab38 FinishNav348
-0:44:13 Tab38 PageLoad
-0:44:13 Tab38 StartNav349 #typed
-0:44:13 Tab38 FinishNav349
-0:44:13 Tab38 PageLoad
-0:44:23 Tab38 StartNav350 #typed
-0:44:23 Tab38 FinishNav350
-0:44:23 Tab38 PageLoad
-0:44:37 Tab38 StartNav351 #typed
-0:44:37 Tab38 FinishNav351
-0:44:37 Tab38 PageLoad
+1:11:24 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+1:11:24 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+1:11:24 Microsoft.Shutdown.TabStripModel.CloseTabs
+1:11:24 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+1:11:24 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+1:11:24 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+1:11:24 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+1:11:24 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+1:11:24 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+1:11:24 Tab30 RenderProcessGone
+1:11:24 Microsoft.UnloadController.ClearUnloadState
+1:11:24 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+1:11:24 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+1:11:24 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+1:11:24 Microsoft.UnloadController.ClearUnloadState
+1:11:24 Browser30 Close Tab30 at 0
+1:11:24 Microsoft.Shutdown.OnWindowClosing
+1:11:24 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+1:11:24 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:11:24 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+1:11:24 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+1:11:24 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+1:11:24 Widget Closed: WebView2MinimalFrame
+1:11:24 Microsoft.UnloadController.TabStripEmpty
+1:11:24 Widget Closed: WebView2MinimalFrame
+1:11:24 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+1:11:24 Microsoft.Shutdown.OnWindowClosing
+1:11:24 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+1:11:24 Microsoft.Browser_Removed
+1:11:24 Widget Closed: WebView2MinimalFrame
+1:11:45 Memory Pressure: Moderate
+1:11:51 Memory Pressure: None
+1:11:53 Memory Pressure: Moderate
+1:12:03 Memory Pressure: Moderate
+1:12:13 Memory Pressure: Moderate
+1:12:23 Memory Pressure: Moderate
+1:12:33 Memory Pressure: Moderate
+1:12:43 Memory Pressure: Moderate
+1:12:53 Memory Pressure: Moderate
+1:13:03 Memory Pressure: Moderate
+1:13:07 Memory Pressure: None
+1:19:30 Microsoft.BrowserList.AddBrowser
+1:19:30 Browser31 Insert active Tab31 at 0
+1:19:30 Tab31 StartNav354 #auto_toplevel
+1:19:30 Tab31 StartNav355 #typed
+1:19:30 Tab31 FinishNav354
+1:19:30 Tab31 PageLoad
+1:19:30 Tab31 FinishNav355
+1:19:30 Tab31 PageLoad
+1:19:30 Tab31 StartNav356 #typed
+1:19:30 Tab31 FinishNav356
+1:19:30 Tab31 PageLoad
+1:19:37 Tab31 StartNav357 #typed
+1:19:37 Tab31 FinishNav357
+1:19:37 Tab31 PageLoad
+1:19:37 Tab31 StartNav358 #typed
+1:19:37 Tab31 FinishNav358
+1:19:37 Tab31 PageLoad
+1:19:42 Tab31 StartNav359 #typed
+1:19:42 Tab31 FinishNav359
+1:19:42 Tab31 PageLoad
+1:19:43 Tab31 StartNav360 #typed
+1:19:43 Tab31 FinishNav360
+1:19:43 Tab31 PageLoad
+1:19:44 Tab31 StartNav361 #typed
+1:19:44 Tab31 FinishNav361
+1:19:44 Tab31 PageLoad
+1:19:54 Tab31 StartNav362 #typed
+1:19:54 Tab31 FinishNav362
+1:19:54 Tab31 PageLoad
+1:20:02 Tab31 StartNav363 #typed
+1:20:02 Tab31 FinishNav363
+1:20:02 Tab31 PageLoad
+1:20:03 Tab31 StartNav364 #typed
+1:20:03 Tab31 FinishNav364
+1:20:03 Tab31 PageLoad
+1:20:11 Tab31 StartNav365 #typed
+1:20:11 Tab31 FinishNav365
+1:20:11 Tab31 PageLoad
+1:20:19 Tab31 StartNav366 #typed
+1:20:19 Tab31 FinishNav366
+1:20:19 Tab31 PageLoad
+1:23:31 Tab31 StartNav367 #typed
+1:23:31 Tab31 FinishNav367
+1:23:31 Tab31 PageLoad
+1:24:34 Tab31 StartNav368 #typed
+1:24:34 Tab31 FinishNav368
+1:24:34 Tab31 PageLoad
+1:24:36 Tab31 StartNav369 #typed
+1:24:36 Tab31 FinishNav369
+1:24:36 Tab31 PageLoad
+1:24:50 Microsoft.BrowserList.AddBrowser
+1:24:50 Browser32 Insert active Tab32 at 0
+1:24:50 Tab32 StartNav370 #auto_toplevel
+1:24:50 Tab32 StartNav371 #typed
+1:24:50 Tab32 FinishNav370
+1:24:50 Tab32 PageLoad
+1:24:50 Tab32 FinishNav371
+1:24:50 Tab32 PageLoad
+1:24:50 Tab32 StartNav372 #typed
+1:24:50 Tab32 FinishNav372
+1:24:50 Tab32 PageLoad
+1:24:54 Tab32 StartNav373 #typed
+1:24:54 Tab32 FinishNav373
+1:24:54 Tab32 PageLoad
+1:24:55 Tab32 StartNav374 #typed
+1:24:55 Tab32 FinishNav374
+1:24:55 Tab32 PageLoad
+1:25:31 Tab32 StartNav375 #typed
+1:25:31 Tab32 FinishNav375
+1:25:31 Tab32 PageLoad
+1:25:53 Tab32 StartNav376 #typed
+1:25:54 Tab32 FinishNav376
+1:25:54 Tab32 PageLoad
+1:25:54 Tab32 StartNav377 #typed
+1:25:54 Tab32 FinishNav377
+1:25:54 Tab32 PageLoad
+1:26:59 Tab32 StartNav378 #typed
+1:26:59 Tab32 FinishNav378
+1:26:59 Tab32 PageLoad
+1:27:01 Tab32 StartNav379 #typed
+1:27:01 Tab32 FinishNav379
+1:27:01 Tab32 PageLoad
+1:27:43 Tab32 StartNav380 #typed
+1:27:43 Tab32 FinishNav380
+1:27:43 Tab32 PageLoad
+1:27:43 Tab32 StartNav381 #typed
+1:27:43 Tab32 FinishNav381
+1:27:43 Tab32 PageLoad
+1:27:44 Tab32 StartNav382 #typed
+1:27:44 Tab32 FinishNav382
+1:27:44 Tab32 PageLoad
+1:28:02 Tab32 StartNav383 #typed
+1:28:02 Tab32 FinishNav383
+1:28:02 Tab32 PageLoad
+1:28:05 Tab32 StartNav384 #typed
+1:28:05 Tab32 FinishNav384
+1:28:05 Tab32 PageLoad
+1:28:05 Tab32 StartNav385 #typed
+1:28:05 Tab32 FinishNav385
+1:28:05 Tab32 PageLoad
+1:31:54 Tab32 StartNav386 #typed
+1:31:54 Tab32 FinishNav386
+1:31:54 Tab32 PageLoad
+1:32:08 Memory Pressure: Moderate
+1:32:10 Tab32 StartNav387 #typed
+1:32:11 Tab32 FinishNav387
+1:32:11 Tab32 PageLoad
+1:32:12 Tab32 StartNav388 #typed
+1:32:12 Tab32 FinishNav388
+1:32:12 Tab32 PageLoad
+1:32:18 Memory Pressure: Moderate
+1:32:20 Memory Pressure: None
+1:37:44 Tab32 StartNav389 #typed
+1:37:44 Tab32 FinishNav389
+1:37:44 Tab32 PageLoad
+1:37:52 Tab32 StartNav390 #typed
+1:37:52 Tab32 FinishNav390
+1:37:52 Tab32 PageLoad
+1:39:09 Tab32 StartNav391 #typed
+1:39:09 Tab32 FinishNav391
+1:39:09 Tab32 PageLoad
+1:39:10 Tab32 StartNav392 #typed
+1:39:10 Tab32 FinishNav392
+1:39:10 Tab32 PageLoad
+1:40:04 Memory Pressure: Moderate
+1:40:14 Memory Pressure: Moderate
+1:40:24 Memory Pressure: Moderate
+1:40:34 Memory Pressure: Moderate
