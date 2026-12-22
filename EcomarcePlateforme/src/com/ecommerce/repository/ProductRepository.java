@@ -8,61 +8,61 @@ import com.ecommerce.model.Product;
 
 public class ProductRepository {
 
-    // Store Product Objects
-    private List<Product> products = new ArrayList<>();
+	// Store Product Objects
+	private List<Product> products = new ArrayList<>();
 
-    // 1. Add Product
-    public void addProduct(Product product) {
+	// 1. Add Product
+	public void addProduct(Product product) {
 
-        products.add(product);
-    }
+		products.add(product);
+	}
 
-    // 2. Get All Products
-    public List<Product> getAllProducts() {
+	// 2. Get All Products
+	public List<Product> getAllProducts() {
 
-        return products;
-    }
+		return products;
+	}
 
-    // 3. Find Product By ID
-    public Product findProductById(int productId) {
+	// 3. Find Product By ID
+	public Product findProductById(int productId) {
 
-        for (Product product : products) {
+		for (Product product : products) {
 
-            if (product.getProductId() == productId) {
+			if (product.getProductId() == productId) {
 
-                return product;
-            }
-        }
+				return product;
+			}
+		}
 
-        return null;
-    }
+		return null;
+	}
 
-    // 4. Check Product ID Exists
-    public boolean existsById(int productId) {
+	// 4. Check Product ID Exists
+	public boolean existsById(int productId) {
 
-        for (Product product : products) {
+		for (Product product : products) {
 
-            if (product.getProductId() == productId) {
+			if (product.getProductId() == productId) {
 
-                return true;
-            }
-        }
+				return true;
+			}
+		}
 
-        return false;
-    }
+		return false;
+	}
 
-    // 5. Delete Product
-    public boolean deleteProduct(int productId) {
+	// 5. Delete Product
+	public boolean deleteProduct(int productId) {
 
-        Product product = findProductById(productId);
+		Product product = findProductById(productId);
 
-        if (product != null) {
+		if (product != null) {
 
-            products.remove(product);
+			products.remove(product);
 
-            return true;
-        }
+			return true;
+		}
 
-        return false;
-    }
+		return false;
+	}
 }

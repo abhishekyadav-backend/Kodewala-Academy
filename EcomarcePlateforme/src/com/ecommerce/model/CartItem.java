@@ -8,8 +8,7 @@ public class CartItem {
     private double price;
     private int quantity;
 
-    public CartItem(int productId, String productName,
-                    double price, int quantity) {
+    public CartItem(int productId, String productName,double price, int quantity) {
         this.productId = productId;
         this.productName = productName;
         this.price = price;
@@ -41,9 +40,6 @@ public class CartItem {
 
     @Override
     public String toString() {
-        return "CartItem [productId=" + productId
-                + ", productName=" + productName
-                + ", price=" + price
-                + ", quantity=" + quantity + "]";
+        return "CartItem [productId=" + productId + ", productName=" + productName+ ", price=" + price + ", quantity=" + quantity + "]";
     }
 }

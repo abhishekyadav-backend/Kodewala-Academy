@@ -1,7 +1,8 @@
 package com.ecommerce.model;
 
 public class Product {
-
+    
+	// Private data
 	private int productId;
 	private String productName;
 	private String category;

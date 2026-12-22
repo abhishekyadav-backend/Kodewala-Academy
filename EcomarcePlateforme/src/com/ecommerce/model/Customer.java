@@ -1,7 +1,7 @@
 package com.ecommerce.model;
 
 public class Customer {
-
+    // Private data
 	private int  customerId;
 	private String name;
 	private String email;

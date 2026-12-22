@@ -5,18 +5,15 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 public class Order {
-
+    // Private data
     private int orderId;
     private int customerId;
     private List<CartItem> cartItems;
     private String orderStatus;
     private LocalDateTime orderDate;
 
-    // Constructor
-    public Order(int orderId, int customerId,
-                 List<CartItem> cartItems,
-                 String orderStatus,
-                 LocalDateTime orderDate) {
+    // Constructor  
+    public Order(int orderId, int customerI,List<CartItem> cartItems,String orderStatus,LocalDateTime orderDate) {
 
         this.orderId = orderId;
         this.customerId = customerId;

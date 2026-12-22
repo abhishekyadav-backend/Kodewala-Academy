@@ -24,22 +24,22 @@ public class CustomerRepository {
 	}
 
 	public boolean updateAddress(int customerId, String address) {
-		
-		Customer  customer = customers.get(customerId);
-		
+
+		Customer customer = customers.get(customerId);
+
 		if (customer != null) {
 			customer.setAddress(address);
 			return true;
 		}
 		return false;
-		
+
 	}
 
-	public boolean deleteCustomer(int customerId) { 
-		
+	public boolean deleteCustomer(int customerId) {
+
 		Customer customer = customers.remove(customerId);
-		
-		return customer !=null;
+
+		return customer != null;
 	}
 
 	public boolean existsById(int customerId) {

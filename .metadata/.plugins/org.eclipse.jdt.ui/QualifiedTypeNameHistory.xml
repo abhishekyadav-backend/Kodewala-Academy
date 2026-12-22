@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <qualifiedTypeNameHistroy>
-    <fullyQualifiedTypeName name="com.kodewala.collection.pratice8.CustomerSystem"/>
-    <fullyQualifiedTypeName name="com.kodewala.pratice10.Mappratice4"/>
-    <fullyQualifiedTypeName name="java.security.KeyStore.Entry"/>
-    <fullyQualifiedTypeName name="java.lang.VerifyError"/>
     <fullyQualifiedTypeName name="javax.security.auth.login.AccountException"/>
     <fullyQualifiedTypeName name="com.kodewala.constructor.practice.Product"/>
     <fullyQualifiedTypeName name="java.util.TreeMap"/>
@@ -38,14 +34,12 @@
     <fullyQualifiedTypeName name="com.ecommerce.exception.DuplicateProductException"/>
     <fullyQualifiedTypeName name="com.ecommerce.exception.InsufficientStockException"/>
     <fullyQualifiedTypeName name="java.lang.RuntimeException"/>
-    <fullyQualifiedTypeName name="java.lang.String"/>
     <fullyQualifiedTypeName name="com.ecommerce.productservice.OrderService"/>
     <fullyQualifiedTypeName name="com.ecommerce.repository.CustomerRepository"/>
     <fullyQualifiedTypeName name="com.ecommerce.exception.InvalidInputException"/>
     <fullyQualifiedTypeName name="java.util.Map.Entry"/>
     <fullyQualifiedTypeName name="com.ecommerce.model.Product"/>
     <fullyQualifiedTypeName name="com.ecommerce.exception.ProductNotFoundException"/>
-    <fullyQualifiedTypeName name="java.util.ArrayList"/>
     <fullyQualifiedTypeName name="java.time.LocalDateTime"/>
     <fullyQualifiedTypeName name="com.ecommerce.exception.CustomerNoteFoundException"/>
     <fullyQualifiedTypeName name="java.util.Collection"/>
@@ -53,11 +47,17 @@
     <fullyQualifiedTypeName name="com.ecommerce.model.Order"/>
     <fullyQualifiedTypeName name="java.util.concurrent.CancellationException"/>
     <fullyQualifiedTypeName name="com.ecommerce.model.Customer"/>
-    <fullyQualifiedTypeName name="com.ecommerce.repository.ProductRepository"/>
     <fullyQualifiedTypeName name="java.util.Map"/>
     <fullyQualifiedTypeName name="java.lang.Integer"/>
-    <fullyQualifiedTypeName name="java.util.List"/>
     <fullyQualifiedTypeName name="com.ecommerce.model.CartItem"/>
     <fullyQualifiedTypeName name="java.util.HashMap"/>
     <fullyQualifiedTypeName name="java.security.PublicKey"/>
+    <fullyQualifiedTypeName name="com.ecommerce.repository.ProductRepository"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.lang.String"/>
+    <fullyQualifiedTypeName name="javax.print.attribute.standard.Chromaticity"/>
+    <fullyQualifiedTypeName name="java.util.stream.Stream"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="java.util.stream.Collector"/>
+    <fullyQualifiedTypeName name="java.util.stream.Collectors"/>
 </qualifiedTypeNameHistroy>
