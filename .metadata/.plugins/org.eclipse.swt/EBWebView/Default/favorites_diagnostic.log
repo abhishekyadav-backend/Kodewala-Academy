@@ -3647,3 +3647,194 @@
 2026-12-22 11:14:16.116: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-12-22 11:14:16.116: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-22 11:14:16.116: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 16:06:37.833: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 03:26:17.804: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 03:26:17.804: [INFO] Profiles total count: 1
+2026-12-23 03:26:17.804: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T11:00:09.497Z
+2026-12-23 03:26:17.804: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 03:26:17.804: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T11:00:09.497Z
+2026-12-23 03:26:17.804: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 03:26:17.804: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 03:26:17.804: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 03:26:17.804: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 04:14:14.969: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 05:54:33.813: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 05:54:33.813: [INFO] Profiles total count: 1
+2026-12-23 05:54:33.813: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T03:40:03.202Z
+2026-12-23 05:54:33.813: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 05:54:33.813: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T03:40:03.202Z
+2026-12-23 05:54:33.813: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 05:54:33.813: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 05:54:33.813: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 05:54:33.813: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 05:54:38.843: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 07:00:17.947: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 07:00:17.947: [INFO] Profiles total count: 1
+2026-12-23 07:00:17.947: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 07:00:17.947: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 07:00:17.947: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 07:00:17.947: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 07:00:17.947: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 07:00:17.947: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 07:00:17.947: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:19:51.439: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:23:49.904: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:23:49.904: [INFO] Profiles total count: 1
+2026-12-23 11:23:49.904: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:23:49.904: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:23:49.904: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:23:49.904: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:23:49.904: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:23:49.904: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:23:49.904: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:23:52.517: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:24:28.474: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:24:28.474: [INFO] Profiles total count: 1
+2026-12-23 11:24:28.474: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:24:28.474: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:24:28.474: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:24:28.474: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:24:28.474: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:24:28.474: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:24:28.474: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:24:33.087: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:26:28.938: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:26:28.938: [INFO] Profiles total count: 1
+2026-12-23 11:26:28.938: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:26:28.938: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:26:28.938: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:26:28.938: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:26:28.938: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:26:28.938: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:26:28.938: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:26:32.009: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:26:46.085: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:26:46.085: [INFO] Profiles total count: 1
+2026-12-23 11:26:46.085: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:26:46.085: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:26:46.085: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:26:46.085: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:26:46.085: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:26:46.085: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:26:46.085: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:26:48.427: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:27:45.248: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:27:45.248: [INFO] Profiles total count: 1
+2026-12-23 11:27:45.248: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:27:45.248: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:27:45.248: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:27:45.248: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:27:45.248: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:27:45.248: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:27:45.248: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:27:48.972: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:27:51.022: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:27:51.022: [INFO] Profiles total count: 1
+2026-12-23 11:27:51.022: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:27:51.022: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:27:51.022: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:27:51.022: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:27:51.022: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:27:51.022: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:27:51.022: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:27:53.285: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:29:51.836: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:29:51.836: [INFO] Profiles total count: 1
+2026-12-23 11:29:51.836: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:29:51.836: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:29:51.836: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:29:51.836: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:29:51.836: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:29:51.836: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:29:51.836: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:29:55.765: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:30:51.510: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:30:51.510: [INFO] Profiles total count: 1
+2026-12-23 11:30:51.510: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:30:51.510: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:30:51.510: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:30:51.510: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:30:51.510: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:30:51.510: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:30:51.510: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:30:53.727: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:32:42.342: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:32:42.342: [INFO] Profiles total count: 1
+2026-12-23 11:32:42.342: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:32:42.342: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:32:42.342: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:32:42.342: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:32:42.342: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:32:42.342: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:32:42.342: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:32:44.686: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:32:56.266: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:32:56.266: [INFO] Profiles total count: 1
+2026-12-23 11:32:56.266: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:32:56.266: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:32:56.266: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:32:56.266: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:32:56.266: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:32:56.266: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:32:56.266: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:32:59.694: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:34:39.883: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:34:39.883: [INFO] Profiles total count: 1
+2026-12-23 11:34:39.883: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:34:39.883: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:34:39.883: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:34:39.883: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:34:39.883: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:34:39.883: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:34:39.883: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:34:43.050: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:34:47.705: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:34:47.705: [INFO] Profiles total count: 1
+2026-12-23 11:34:47.705: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:34:47.706: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:34:47.706: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:34:47.706: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:34:47.706: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:34:47.706: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:34:47.706: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:34:50.433: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:35:02.412: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:35:02.412: [INFO] Profiles total count: 1
+2026-12-23 11:35:02.412: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:35:02.412: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:35:02.412: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:35:02.412: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:35:02.412: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:35:02.412: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:35:02.412: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:35:06.304: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:35:23.712: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:35:23.712: [INFO] Profiles total count: 1
+2026-12-23 11:35:23.712: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:35:23.712: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:35:23.712: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:35:23.712: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:35:23.712: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:35:23.712: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:35:23.712: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:35:27.469: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:50:23.989: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:50:23.989: [INFO] Profiles total count: 1
+2026-12-23 11:50:23.989: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:50:23.989: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:50:23.989: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:50:23.989: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:50:23.989: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:50:23.989: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:50:23.989: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:50:28.429: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 11:54:54.069: [INFO] CurrentProfilePath: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:54:54.069: [INFO] Profiles total count: 1
+2026-12-23 11:54:54.069: [INFO] Profile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:54:54.069: [INFO] LastUsedProfileDir: F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 11:54:54.069: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=F:\KodeWala Program\August\WorkSpace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-23T05:54:38.502Z
+2026-12-23 11:54:54.069: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 11:54:54.069: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 11:54:54.069: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 11:54:54.069: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 16:30:28.885: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
