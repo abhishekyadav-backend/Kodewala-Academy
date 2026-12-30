@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <qualifiedTypeNameHistroy>
-    <fullyQualifiedTypeName name="com.ecommerce.repository.OrderRepository"/>
-    <fullyQualifiedTypeName name="com.ecommerce.model.Order"/>
-    <fullyQualifiedTypeName name="java.util.concurrent.CancellationException"/>
-    <fullyQualifiedTypeName name="com.ecommerce.model.Customer"/>
-    <fullyQualifiedTypeName name="com.ecommerce.model.CartItem"/>
-    <fullyQualifiedTypeName name="java.util.HashMap"/>
-    <fullyQualifiedTypeName name="com.ecommerce.repository.ProductRepository"/>
     <fullyQualifiedTypeName name="javax.print.attribute.standard.Chromaticity"/>
     <fullyQualifiedTypeName name="java.lang.Number"/>
     <fullyQualifiedTypeName name="java.util.Set"/>
@@ -46,18 +39,25 @@
     <fullyQualifiedTypeName name="com.inheritance.pratice.Doctor"/>
     <fullyQualifiedTypeName name="com.inheritance.pratice.Surgeon"/>
     <fullyQualifiedTypeName name="java.util.concurrent.ForkJoinPool"/>
-    <fullyQualifiedTypeName name="com.inheritance.pratice.Staff"/>
     <fullyQualifiedTypeName name="com.abstraction.praticce.TvRemote"/>
     <fullyQualifiedTypeName name="com.abstraction.praticce.Remote"/>
     <fullyQualifiedTypeName name="com.abstraction.praticce.Circle"/>
     <fullyQualifiedTypeName name="com.abstraction.praticce.Rectangle"/>
-    <fullyQualifiedTypeName name="com.abstraction.praticce.Shape"/>
     <fullyQualifiedTypeName name="java.lang.String"/>
     <fullyQualifiedTypeName name="com.abstraction.praticce.Bike"/>
     <fullyQualifiedTypeName name="com.abstraction.praticce.Car"/>
     <fullyQualifiedTypeName name="com.abstraction.praticce.Vehicle"/>
     <fullyQualifiedTypeName name="com.polymorphisam.Calculator"/>
-    <fullyQualifiedTypeName name="java.lang.Override"/>
     <fullyQualifiedTypeName name="com.polymorphisam.Vehical"/>
     <fullyQualifiedTypeName name="com.polymorphisam.Car"/>
+    <fullyQualifiedTypeName name="com.polymorphisam.Bank"/>
+    <fullyQualifiedTypeName name="org.omg.CosNaming.NamingContextExt"/>
+    <fullyQualifiedTypeName name="java.lang.Math"/>
+    <fullyQualifiedTypeName name="com.abstraction.praticce.Shape"/>
+    <fullyQualifiedTypeName name="com.polymorphisam.Rectangle"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="com.polymorphisam.Manager"/>
+    <fullyQualifiedTypeName name="com.polymorphisam.Developer"/>
+    <fullyQualifiedTypeName name="com.polymorphisam.Employee"/>
+    <fullyQualifiedTypeName name="com.inheritance.pratice.Staff"/>
 </qualifiedTypeNameHistroy>

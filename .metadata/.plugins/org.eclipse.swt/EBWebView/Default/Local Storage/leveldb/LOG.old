@@ -1,3 +1,5 @@
-2026/12/29-14:03:19.929 42dc Recovering log #505
-2026/12/29-14:03:19.943 42dc Delete type=0 #505
-2026/12/29-14:03:19.943 42dc Delete type=3 #504
+2026/12/30-23:08:29.931 4ba4 Recovering log #551
+2026/12/30-23:08:29.931 4ba4 Level-0 table #553: started
+2026/12/30-23:08:29.932 4ba4 Level-0 table #553: 0 bytes OK
+2026/12/30-23:08:29.950 4ba4 Delete type=0 #551
+2026/12/30-23:08:29.950 4ba4 Delete type=3 #550
