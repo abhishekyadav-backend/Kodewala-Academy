@@ -7,7 +7,7 @@
     <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
         <listEntry value="1"/>
     </listAttribute>
-    <stringAttribute key="org.eclipse.debug.core.terminate.timestamp" value="1798562677738"/>
+    <stringAttribute key="org.eclipse.debug.core.terminate.timestamp" value="1798698433008"/>
     <booleanAttribute key="org.eclipse.jdt.launching.ATTR_EXCLUDE_TEST_CODE" value="true"/>
     <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="com.polymorphisam.Calculator"/>
     <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="Revision"/>
